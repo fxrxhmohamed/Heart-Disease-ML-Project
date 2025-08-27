@@ -10,6 +10,3 @@ A machine learning project to predict heart disease using clinical features. Inc
 4. Supervised Learning: `notebooks/04_supervised_learning.ipynb`
 5. Unsupervised Learning: `notebooks/05_unsupervised_learning.ipynb`
 6. Hyperparameter Tuning: `notebooks/06_hyperparameter_tuning.ipynb`
-
-## Streamlit App
-1. Run the app:
